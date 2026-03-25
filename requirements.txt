@@ -1,0 +1,14 @@
+# ===========================================
+# Dependencies for Invoice RAG Chatbot
+# ===========================================
+# Compatible with: Python 3.14.3, LangChain v1.x+
+# Install all at once:  pip install -r requirements.txt
+
+langchain-core>=0.3.0          # Core: Document, PromptTemplate, Runnables, OutputParsers
+langchain-openai>=0.2.0        # OpenAI integration (ChatOpenAI, OpenAIEmbeddings)
+langchain-community>=0.3.0     # Community integrations (FAISS vector store)
+langchain-text-splitters>=0.3.0 # Text splitting (RecursiveCharacterTextSplitter)
+openai>=1.0.0                  # OpenAI Python SDK
+faiss-cpu>=1.7.0               # Vector similarity search (CPU version)
+pdfplumber>=0.10.0             # PDF text + TABLE extraction (key for invoices)
+python-dotenv>=1.0.0           # Loads .env file into os.environ (reads your API key)
